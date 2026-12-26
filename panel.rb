@@ -12,9 +12,9 @@ FIELDS = {
 @data = `JSON.parse(localStorage.getItem("rf1") || "null") || []`
 if @data.empty?
   @data = Array.new(13) { [] }
-  @data[1] << [1,'RF WALLMARKET']
+  @data[1] << [1,'Minha empresa']
   @data[2] << [2,'Matriz',1]
-  @data[12] << [3,'RF WALLMARKET','Administrador']
+  @data[12] << [3,'Minha empresa','Administrador']
 end
 
 def current
@@ -100,7 +100,7 @@ def listing
       detail += ' · Repor' if r[5] <= r[6]
       row(h(r[1]),detail,button("edit:#{id}",@tab == 5 ? 'Ajustar' : 'Editar'))
     when 6
-      row(h(r[1]),"RF-UNIDADE-#{id}",button("qr:#{id}",'Mostrar QR'))
+      row(h(r[1]),"MP-UNIT-#{id}",button("qr:#{id}",'Mostrar QR'))
     when 8,9 then order_row(r)
     when 10 then row(name(7,r[1]),"#{r[2]} · #{r[3]}")
     when 11 then row(h(r[1]),"#{r[2]} · #{h(r[3])}")
@@ -237,7 +237,7 @@ def dispatch(action)
   when 'edit' then editor(@tab == 5 ? 4 : @tab,id)
   when 'close' then `dialog.close()`
   when 'qr'
-    popup(name(2,id),%Q(<div class="qr">#{`unitCode(#{id})`}<br>RF-UNIDADE-#{id}</div>))
+    popup(name(2,id),%Q(<div class="qr">#{`unitCode(#{id})`}<br>MP-UNIT-#{id}</div>))
   when 'pay','cancel'
     o = find(8,id)
     return unless o[4] == 'Pendente'

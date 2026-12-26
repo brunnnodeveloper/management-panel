@@ -15,7 +15,7 @@ const brl=cents=>(cents/100).toLocaleString('pt-BR',{style:'currency',currency:'
 const now=()=>new Date().toLocaleString('pt-BR')
 function unitCode(id){
  const qr=qrcode(0,'M')
- qr.addData('RF-UNIDADE-'+id)
+ qr.addData('MP-UNIT-'+id)
  qr.make()
  return qr.createSvgTag(7,4)
 }

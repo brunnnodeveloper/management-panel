@@ -8,5 +8,5 @@ java -jar "$ECJ" -8 -nowarn -proc:none -classpath "$ANDROID_JAR" -d out/classes 
 "$BT/aapt" package -f -M AndroidManifest.xml -I "$ANDROID_JAR" -S res -A out/assets -F out/raw.apk
 (cd out && zip -q raw.apk classes.dex)
 "$BT/zipalign" -f 4 out/raw.apk out/aligned.apk
-"$BT/apksigner" sign --ks "$KEYSTORE" --ks-pass env:STOREPASS --out out/RF-Gestao.apk out/aligned.apk
-"$BT/apksigner" verify --verbose out/RF-Gestao.apk
+"$BT/apksigner" sign --ks "$KEYSTORE" --ks-pass env:STOREPASS --out out/management-panel.apk out/aligned.apk
+"$BT/apksigner" verify --verbose out/management-panel.apk
