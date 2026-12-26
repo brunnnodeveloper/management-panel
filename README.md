@@ -2,7 +2,7 @@
 
 An offline Android dashboard for small stores. Set stock thresholds, create orders and track paid revenue on one device. Built with Ruby, Opal and Android WebView.
 
-[**Download the signed APK**](https://github.com/brunnnodeveloper/management-panel/releases/download/v1.1.0/management-panel.apk) · [**Try the English demo**](https://brunnnodeveloper.github.io/management-panel/demo/) · [**Watch the narrated tour at 2×**](https://brunnnodeveloper.github.io/management-panel/#tour)
+[**Download the signed APK**](https://raw.githubusercontent.com/brunnnodeveloper/management-panel/main/downloads/management-panel.apk) · [**Try the English demo**](https://brunnnodeveloper.github.io/management-panel/demo/) · [**Watch the narrated tour at 2×**](https://brunnnodeveloper.github.io/management-panel/#tour)
 
 **Buying a custom version?** [Contact the developer at brunnojob.tech](https://brunnojob.tech/) for implementation, branding and integration inquiries.
 
@@ -24,8 +24,8 @@ Save a pending order for two mugs. Stock drops to three and triggers a restock a
 
 ## Download and install on Android
 
-1. On Android 8.0 or later, update Android System WebView and open [GitHub Releases](https://github.com/brunnnodeveloper/management-panel/releases/latest).
-2. Under **Assets**, tap **management-panel.apk**. The source code archives are for developers.
+1. On Android 8.0 or later, update Android System WebView and open [the APK download](https://raw.githubusercontent.com/brunnnodeveloper/management-panel/main/downloads/management-panel.apk).
+2. Save **management-panel.apk**. The source code archives are for developers.
 3. Open the APK from **Downloads**. If prompted, allow installation from this source, then tap **Install**. Disable that permission again afterward.
 4. Open **management-panel service**. The installed app uses Brazilian Portuguese and Brazilian reais. Swipe the tabs horizontally to reach all sections.
 5. Set your business name in **Minha conta**, add a category in **Categorias**, then a product in **Produtos**. Use **Pedido** for a sale and **Pagamentos → Receber** to record payment.
@@ -72,7 +72,7 @@ The build verifies the signature and writes **out/management-panel.apk**. A buil
 
 Run `node compile.js` to compile the Ruby source for the Android assets and English demo. Serve the mobile assets with `python -m http.server 8361 --bind 127.0.0.1 -d out/assets`. In a second terminal with Python Playwright and Chromium installed, run `python smoke.py`. Set CHROMIUM to use a local browser executable.
 
-The test covers order creation, local persistence, QR generation, cancellation, minimum age checks and insufficient stock. GitHub Pages serves the landing page and English demo from **docs/**.
+The test covers order creation, local persistence, QR generation, cancellation, minimum age checks and insufficient stock. GitHub Pages serves the landing page and English demo from the root of **main**.
 
 ## License
 
