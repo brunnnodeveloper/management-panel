@@ -1,5 +1,7 @@
 # management-panel service
 
+[![Dashboard preview with sample orders, paid revenue and low stock alerts](docs/media/preview.png)](https://brunnnodeveloper.github.io/management-panel/demo/)
+
 An offline Android dashboard for small stores. Set stock thresholds, create orders and track paid revenue on one device. Built with Ruby, Opal and Android WebView.
 
 [**Download the signed APK**](https://raw.githubusercontent.com/brunnnodeveloper/management-panel/main/downloads/management-panel.apk) · [**Try the English demo**](https://brunnnodeveloper.github.io/management-panel/demo/) · [**Watch the narrated tour at 2×**](https://brunnnodeveloper.github.io/management-panel/#tour)
