@@ -1,0 +1,7 @@
+node_modules/
+out/
+*.p12
+*.jks
+*.apk
+*.idsig
+.env
