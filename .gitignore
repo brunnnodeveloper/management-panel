@@ -5,3 +5,6 @@ out/
 *.apk
 *.idsig
 .env
+demo/runtime.js
+demo/en.js
+demo/pt-BR.js

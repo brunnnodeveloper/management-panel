@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>management-panel service • Offline Android inventory and orders</title>
-<meta name="description" content="Track orders, inventory and manual payments offline on Android. Try the interactive browser demo or download the signed APK.">
+<title data-pt="Management Panel • Estoque e pedidos offline no Android">management-panel service • Offline Android inventory and orders</title>
+<meta name="description" data-br="Controle pedidos, estoque e pagamentos offline no Android. Teste no navegador ou baixe o APK assinado." data-us="Track orders, inventory and manual payments offline on Android. Try the interactive browser demo or download the signed APK." content="Track orders, inventory and manual payments offline on Android. Try the interactive browser demo or download the signed APK.">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f7f8fa;color:#10203a;font:16px/1.55 system-ui,sans-serif}
 .wrap{max-width:1200px;margin:auto;padding-inline:5%}a{color:inherit;font-weight:650;text-underline-offset:4px}
@@ -20,18 +20,30 @@ section{padding:54px 0}h2{letter-spacing:-1px;font-size:32px;margin:0 0 15px}
 ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:0}li{padding-top:20px;border-top:2px solid #dfaa53}
 h3{margin:0}footer{border-top:1px solid #d9dfe9;padding:26px 0 46px;justify-content:space-between}
 @media(max-width:850px){article,ol{grid-template-columns:1fr;gap:32px}article{padding:38px 0}nav{gap:12px}nav strong{width:100%}}
+</style>
+<link rel="stylesheet" href="demo/preferences.css">
+<script src="demo/preferences.js"></script>
+<style>
+nav,footer{border-color:var(--edge-color)}
+svg,em{color:var(--accent)}
+header p,p,figcaption{color:var(--copy)}
+video{aspect-ratio:16/9;background:#101f38}
+nav{gap:16px}
+h1{font-size:clamp(36px,4.7vw,60px)}
+@media(max-width:1030px){nav strong{width:100%}.preferences{margin-left:auto}}
+@media(max-width:650px){.preferences{margin-left:0}nav{gap:12px;font-size:13px}nav strong{font-size:16px}.cta{gap:12px}}
 </style></head>
 <body><header><div class="wrap">
-<nav><strong><svg width="30" height="30" viewBox="0 0 36 36"><path fill="currentColor" d="M2 30V6H8L18 18L28 6H34V30H27V17L18 28L9 17V30Z"/></svg>management-panel service</strong><a href="#install">Install</a><a href="https://github.com/brunnnodeveloper/management-panel">GitHub ↗</a><a href="https://brunnojob.tech/">Custom development ↗</a></nav>
-<article><div><small><em>Android 8+ &nbsp; / &nbsp; Version 1.1</em></small>
-<h1>Run your store<br><em>offline.</em></h1>
-<p>Track stock, record orders and see what customers have paid. Keep the records on your device, even when the connection drops.</p>
-<div class="cta"><a href="https://raw.githubusercontent.com/brunnnodeveloper/management-panel/main/downloads/management-panel.apk">↓ Download APK</a><a href="demo/">Try the live demo →</a></div></div>
-<figure id="tour"><video controls playsinline preload="metadata" poster="docs/media/poster.jpg" src="docs/media/tour.mp4"><track kind="captions" src="docs/media/en.vtt" srclang="en" label="English"></video>
-<figcaption>Watch a sale in 30 seconds · English walkthrough · 2×</figcaption></figure></article></div></header>
-<main class="wrap"><section id="install"><h2>From download to first sale</h2>
-<ol><li><h3>01 / Install the APK</h3><p>Open the signed APK from Downloads. If Android asks, allow this source for installation, then turn that permission off again.</p></li>
-<li><h3>02 / Set up your catalog</h3><p>Open Categories, add a category, then enter a product, price, quantity and restock threshold in Products.</p></li>
-<li><h3>03 / Record a payment</h3><p>Save an order to reduce stock. After payment, select Mark paid to count the sale in your revenue.</p></li></ol>
-<p>The Android app is in Brazilian Portuguese. The English demo saves data separately in your browser. Use sample data only. Payments are recorded manually.</p></section>
-<footer><b>Need a version for your business?</b><a href="https://brunnojob.tech/">Discuss your project ↗</a></footer></main></body></html>
+<nav><strong><svg width="30" height="30" viewBox="0 0 36 36"><path fill="currentColor" d="M2 30V6H8L18 18L28 6H34V30H27V17L18 28L9 17V30Z"/></svg>management-panel service</strong><a href="#install" data-pt="Instalar">Install</a><a href="https://github.com/brunnnodeveloper/management-panel">GitHub</a><a href="https://brunnojob.tech/" data-pt="Desenvolvimento sob medida">Custom development</a><div class="preferences" role="group"></div></nav>
+<article><div><small><em data-pt="Android 8+  /  Versão 1.1">Android 8+ &nbsp; / &nbsp; Version 1.1</em></small>
+<h1><span data-pt="Sua loja">Run your store</span><br><em data-pt="sem internet.">offline.</em></h1>
+<p data-pt="Controle o estoque, registre pedidos e acompanhe os pagamentos. Os dados ficam no seu aparelho, mesmo quando a conexão cai.">Track stock, record orders and see what customers have paid. Keep the records on your device, even when the connection drops.</p>
+<div class="cta"><a href="https://raw.githubusercontent.com/brunnnodeveloper/management-panel/main/downloads/management-panel.apk" data-pt="Baixar APK">Download APK</a><a id="try-demo" href="demo/" data-pt="Testar demonstração">Try the live demo</a></div></div>
+<figure id="tour"><video controls playsinline preload="metadata" poster="docs/media/poster.jpg" src="docs/media/tour.mp4"><track kind="captions" src="docs/media/en.vtt" srclang="en" label="English"><track kind="captions" src="docs/media/pt-BR.vtt" srclang="pt-BR" label="Português do Brasil"></video>
+<figcaption data-pt="Veja uma venda em 30 segundos · Áudio em inglês com legendas em português · 2×">Watch a sale in 30 seconds · English walkthrough · 2×</figcaption></figure></article></div></header>
+<main class="wrap"><section id="install"><h2 data-pt="Do download à primeira venda">From download to first sale</h2>
+<ol><li><h3 data-pt="01 / Instale o APK">01 / Install the APK</h3><p data-pt="Abra o APK assinado na pasta Downloads. Se o Android solicitar, permita a instalação por essa fonte e desative a permissão ao terminar.">Open the signed APK from Downloads. If Android asks, allow this source for installation, then turn that permission off again.</p></li>
+<li><h3 data-pt="02 / Monte seu catálogo">02 / Set up your catalog</h3><p data-pt="Em Categorias, adicione uma categoria. Depois, em Produtos, informe o nome, o preço, a quantidade e o estoque mínimo.">Open Categories, add a category, then enter a product, price, quantity and restock threshold in Products.</p></li>
+<li><h3 data-pt="03 / Registre o pagamento">03 / Record a payment</h3><p data-pt="Salve o pedido para dar baixa no estoque. Quando o cliente pagar, selecione Receber para incluir a venda na receita.">Save an order to reduce stock. After payment, select Mark paid to count the sale in your revenue.</p></li></ol>
+<p data-pt="O aplicativo Android está em português do Brasil. A demonstração salva os dados separadamente no navegador. Use apenas dados de exemplo. Os pagamentos são registrados manualmente.">The Android app is in Brazilian Portuguese. The browser demo saves data separately in your browser. Use sample data only. Payments are recorded manually.</p></section>
+<footer><b data-pt="Quer uma versão para sua empresa?">Need a version for your business?</b><a href="https://brunnojob.tech/" data-pt="Converse sobre seu projeto">Discuss your project</a></footer></main></body></html>

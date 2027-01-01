@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#101f38"/>
+<g fill="none" stroke="#334967" stroke-width="2"><circle cx="616" cy="224" r="208"/><circle cx="616" cy="224" r="244"/><circle cx="616" cy="224" r="281"/></g>
+<g font-family="Arial,sans-serif" fill="#fff">
+<text x="46" y="60" font-size="24" font-weight="bold">Management Panel</text>
+<text x="46" y="143" fill="#efbc60" font-size="17" letter-spacing="2">01 / VISÃO GERAL</text>
+<text x="46" y="212" font-size="53" font-weight="bold">Sua loja</text>
+<text x="46" y="268" font-size="53" font-weight="bold">no bolso.</text>
+<text x="46" y="317" font-size="21">Estoque, pedidos e pagamentos</text><text x="46" y="345" font-size="21">no Android, mesmo sem internet.</text>
+<rect x="492" y="23" width="242" height="408" rx="28" fill="#071120" stroke="#587093" stroke-width="3"/>
+<rect x="502" y="34" width="222" height="387" rx="20" fill="#eef2fa"/>
+<path d="M502 105V54Q502 34 522 34H704Q724 34 724 54V105Z" fill="#193455"/>
+<text x="519" y="77" font-size="21" font-weight="bold">Visão geral</text>
+<g fill="#fff"><rect x="514" y="122" width="198" height="74" rx="10"/><rect x="514" y="206" width="198" height="74" rx="10"/></g>
+<g fill="#122643" font-size="18"><text x="530" y="166">Produtos</text><text x="530" y="250">Pedidos</text><text x="682" y="166">0</text><text x="682" y="250">0</text></g>
+<rect x="514" y="291" width="198" height="104" rx="10" fill="#193455"/><text x="530" y="329" fill="#efbc60" font-size="18">Receita paga</text><text x="530" y="366" font-size="26">R$ 0,00</text>
+</g></svg>

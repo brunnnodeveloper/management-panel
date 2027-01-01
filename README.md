@@ -6,7 +6,7 @@
 
 An offline Android dashboard for small stores. Set stock thresholds, create orders and track paid revenue on one device. Built with Ruby, Opal and Android WebView.
 
-[**Download the signed APK**](https://raw.githubusercontent.com/brunnnodeveloper/management-panel/main/downloads/management-panel.apk) · [**Try the English demo**](https://brunnnodeveloper.github.io/management-panel/demo/) · [**Watch the narrated tour at 2×**](https://brunnnodeveloper.github.io/management-panel/#tour)
+[**Download the signed APK**](https://raw.githubusercontent.com/brunnnodeveloper/management-panel/main/downloads/management-panel.apk) · [**Try the demo in English or Brazilian Portuguese**](https://brunnnodeveloper.github.io/management-panel/demo/) · [**Watch the narrated tour at 2×**](https://brunnnodeveloper.github.io/management-panel/#tour)
 
 **Buying a custom version?** [Contact the developer at brunnojob.tech](https://brunnojob.tech/) for implementation, branding and integration inquiries.
 
@@ -74,10 +74,12 @@ The build verifies the signature and writes **out/management-panel.apk**. A buil
 
 ## Test the interface
 
-Run `node compile.js` to compile the Ruby source for the Android assets and English demo. Serve the mobile assets with `python -m http.server 8361 --bind 127.0.0.1 -d out/assets`. In a second terminal with Python Playwright and Chromium installed, run `python smoke.py`. Set CHROMIUM to use a local browser executable.
+Run `npm ci --ignore-scripts` and then `node compile.js` to compile the Ruby source for the Android assets and bilingual demo. Serve the mobile assets with `python -m http.server 8361 --bind 127.0.0.1 -d out/assets`. In a second terminal with Python Playwright and Chromium installed, run `python smoke.py`. Set CHROMIUM to use a local browser executable.
 
-The test covers order creation, local persistence, QR generation, cancellation, minimum age checks and insufficient stock. GitHub Pages serves the landing page and English demo from the root of **main**.
+The test covers order creation, local persistence, QR generation, cancellation, minimum age checks and insufficient stock. GitHub Pages serves the landing page and bilingual demo from the root of **main**.
 
 ## License
 
 [MIT](LICENSE). See [third-party notices](THIRD_PARTY.txt) for Opal and the QR generator.
+
+For the web checks, serve the repository root on port 8361 after compilation and run `python web_smoke.py`. These checks switch languages during an order, verify theme persistence and exercise the demo at four screen widths.
