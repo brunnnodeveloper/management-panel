@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" sizes="any" href="demo/favicon.svg">
 <title data-pt="Management Panel • Estoque e pedidos offline no Android">management-panel service • Offline Android inventory and orders</title>
 <meta name="description" data-br="Controle pedidos, estoque e pagamentos offline no Android. Teste no navegador ou baixe o APK assinado." data-us="Track orders, inventory and manual payments offline on Android. Try the interactive browser demo or download the signed APK." content="Track orders, inventory and manual payments offline on Android. Try the interactive browser demo or download the signed APK.">
 <style>
@@ -21,7 +22,7 @@ ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;pad
 h3{margin:0}footer{border-top:1px solid #d9dfe9;padding:26px 0 46px;justify-content:space-between}
 @media(max-width:850px){article,ol{grid-template-columns:1fr;gap:32px}article{padding:38px 0}nav{gap:12px}nav strong{width:100%}}
 </style>
-<link rel="stylesheet" href="demo/preferences.css">
+<link rel="stylesheet" href="demo/preferences.css?v=3">
 <script src="demo/preferences.js"></script>
 <style>
 nav,footer{border-color:var(--edge-color)}
@@ -34,7 +35,7 @@ h1{font-size:clamp(36px,4.7vw,60px)}
 @media(max-width:650px){.preferences{margin-left:0}nav{gap:12px;font-size:13px}nav strong{font-size:16px}.cta{gap:12px}}
 </style></head>
 <body><header><div class="wrap">
-<nav><strong><svg width="30" height="30" viewBox="0 0 36 36"><path fill="currentColor" d="M2 30V6H8L18 18L28 6H34V30H27V17L18 28L9 17V30Z"/></svg>management-panel service</strong><a href="#install" data-pt="Instalar">Install</a><a href="https://github.com/brunnnodeveloper/management-panel">GitHub</a><a href="https://brunnojob.tech/" data-pt="Desenvolvimento sob medida">Custom development</a><div class="preferences" role="group"></div></nav>
+<nav><strong class="brand"><img width="44" height="44" alt="" src="demo/brand.svg"><span>Management Panel<b>brunnojob</b></span></strong><a href="#install" data-pt="Instalar">Install</a><a href="https://github.com/brunnnodeveloper/management-panel">GitHub</a><a href="https://brunnojob.tech/" data-pt="Desenvolvimento sob medida">Custom development</a><div class="preferences" role="group"></div></nav>
 <article><div><small><em data-pt="Android 8+  /  Versão 1.1">Android 8+ &nbsp; / &nbsp; Version 1.1</em></small>
 <h1><span data-pt="Sua loja">Run your store</span><br><em data-pt="sem internet.">offline.</em></h1>
 <p data-pt="Controle o estoque, registre pedidos e acompanhe os pagamentos. Os dados ficam no seu aparelho, mesmo quando a conexão cai.">Track stock, record orders and see what customers have paid. Keep the records on your device, even when the connection drops.</p>
@@ -46,4 +47,7 @@ h1{font-size:clamp(36px,4.7vw,60px)}
 <li><h3 data-pt="02 / Monte seu catálogo">02 / Set up your catalog</h3><p data-pt="Em Categorias, adicione uma categoria. Depois, em Produtos, informe o nome, o preço, a quantidade e o estoque mínimo.">Open Categories, add a category, then enter a product, price, quantity and restock threshold in Products.</p></li>
 <li><h3 data-pt="03 / Registre o pagamento">03 / Record a payment</h3><p data-pt="Salve o pedido para dar baixa no estoque. Quando o cliente pagar, selecione Receber para incluir a venda na receita.">Save an order to reduce stock. After payment, select Mark paid to count the sale in your revenue.</p></li></ol>
 <p data-pt="O aplicativo Android está em português do Brasil. A demonstração salva os dados separadamente no navegador. Use apenas dados de exemplo. Os pagamentos são registrados manualmente.">The Android app is in Brazilian Portuguese. The browser demo saves data separately in your browser. Use sample data only. Payments are recorded manually.</p></section>
-<footer><b data-pt="Quer uma versão para sua empresa?">Need a version for your business?</b><a href="https://brunnojob.tech/" data-pt="Converse sobre seu projeto">Discuss your project</a></footer></main></body></html>
+<footer><b data-pt="Quer uma versão para sua empresa?">Need a version for your business?</b><a href="https://brunnojob.tech/" data-pt="Converse sobre seu projeto">Discuss your project</a></footer><footer class="credits">
+  <span><span data-pt="Desenvolvido por">Developed by</span> <a href="https://brunnojob.tech/">brunnojob</a></span>
+  <div><a href="https://brunnojob.tech/">brunnojob.tech</a><a href="https://brunnodev.store/">brunnodev.store</a></div>
+</footer></main></body></html>

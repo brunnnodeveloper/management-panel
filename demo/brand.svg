@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="title">
+  <title id="title">Management Panel · brunnojob</title>
+  <rect width="80" height="80" rx="19" fill="#10203a"/>
+  <rect x="2" y="2" width="76" height="76" rx="17" fill="none" stroke="#efbc60" stroke-width="2"/>
+  <path fill="#efbc60" d="M13 51V15h11l16 19 16-19h11v36H56V31L40 50 24 31v20Z"/>
+  <path fill="none" stroke="#fff4d7" stroke-width="5" stroke-linejoin="round" d="m16 56 7 6-7 6m13-3h17"/>
+  <path stroke="#efbc60" stroke-width="5" d="M51 65h15"/>
+</svg>
